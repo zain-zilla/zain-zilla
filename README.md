@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Zilla (ZAINSHAZ) 👋
 
-<!--
-**zain-zilla/zain-zilla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build **AI automations, audio tools and XR experiences**, from Da Nang, Vietnam.
 
-Here are some ideas to get you started:
+I'm also a music producer (**ZILLATHEANOMALY**) and have spent 10+ years running companies in logistics, construction and live events. So I build tools that solve real business and creative problems, not just demos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- **AI automation and local LLMs:** n8n workflows, AI agents, Claude API, Ollama with Qwen running on my own GPU, Docker
+- **Audio and music tech:** Web Audio synthesis, sound design, MIDI, AI music evaluation
+- **XR for Meta Quest 3:** Unity, mixed reality, WebXR
+
+## Featured projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [**Web Synth**](https://github.com/zain-zilla/web-synth-1) · [live demo](https://zain-zilla.github.io/web-synth-1) | Polyphonic browser synth: ADSR envelope, resonant filter with its own envelope, delay, MIDI with velocity, 16-step sequencer, WAV export | JavaScript, Web Audio API |
+| [**Mission 3D Studio**](https://github.com/zain-zilla/mission3d) | Interactive 3D asset studio for viewing and tweaking models in the browser | React, TypeScript, Vite, React Three Fiber, Leva |
+
+## Building right now
+
+- 🤖 **n8n AI workflows:** website uptime monitor, product page change monitor, and a "Prompt Lab" that compares prompts from three angles
+- 🖥️ **Local AI stack:** n8n + Postgres + Ollama in Docker, running models on a laptop GPU
+- 🥽 **Card Ricochet AR:** a mixed reality game for Quest 3
+
+## Contact
+
+📧 zainluthu@gmail.com
+
+Open to **AI automation projects, AI evaluation work, and audio or XR collaborations.**
