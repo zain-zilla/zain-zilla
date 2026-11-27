@@ -14,7 +14,7 @@ I'm also a music producer (**ZILLATHEANOMALY**) and have spent 10+ years running
 
 | Project | What it is | Built with |
 |---|---|---|
-| [**Web Synth**](https://github.com/zain-zilla/web-synth-1) · [live demo](https://zain-zilla.github.io/web-synth-1) | Polyphonic browser synth: ADSR envelope, resonant filter with its own envelope, delay, MIDI with velocity, 16-step sequencer, WAV export | JavaScript, Web Audio API |
+| [**RIOT//BOX**](https://github.com/zain-zilla/riot-box) · [live demo](https://zain-zilla.github.io/riot-box/) · [VR mode](https://zain-zilla.github.io/riot-box/xr.html) | Punk browser synth: unison, LFO, drive, reverb, sidechain, arpeggiator, drum sequencer, MIDI, a live visual for every effect, WAV export, and a WebXR VR mode for Meta Quest | JavaScript, Web Audio API, WebXR, three.js |
 | [**n8n AI Workflows**](https://github.com/zain-zilla/n8n-ai-workflows) | Website uptime monitor, page change monitor, a multi-agent "Prompt Lab" where Claude agents write and judge prompts, and Claude vs Gemini side by side | n8n (self-hosted), Claude API, Gemini API, JavaScript |
 | [**Local AI Stack**](https://github.com/zain-zilla/local-ai-stack) | Free, private AI automation on one laptop: n8n + Postgres in Docker, Ollama running Qwen on the GPU, one-command start and backup scripts | Docker Compose, n8n, Postgres, Ollama, PowerShell |
 | [**Mission 3D Studio**](https://github.com/zain-zilla/mission3d) · [live demo](https://mission3d.vercel.app) | Interactive 3D asset studio for viewing and tweaking models in the browser | React, TypeScript, Vite, React Three Fiber, Leva |
